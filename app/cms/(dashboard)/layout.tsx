@@ -1,5 +1,6 @@
 import { CmsHeaderActions } from "@/components/cms/cms-header-actions";
 import { CmsSidebar } from "@/components/cms/cms-sidebar";
+import { ReportProblemButton } from "@/components/monitoring/report-problem-button";
 
 export default function CmsDashboardLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -24,6 +25,7 @@ export default function CmsDashboardLayout({ children }: { children: React.React
           </div>
         </div>
       </div>
+      <ReportProblemButton />
     </div>
   );
 }

@@ -7,6 +7,7 @@ import { SiteOfflineNotice } from "@/components/layout/site-offline-notice";
 import { GlobalJsonLd } from "@/components/seo/global-json-ld";
 import { AosProvider } from "@/components/providers/aos-provider";
 import { getDatabaseOnline } from "@/lib/db-fallback";
+import { BrowserErrorReporter } from "@/components/monitoring/browser-error-reporter";
 import {
   DEFAULT_DESCRIPTION,
   DEFAULT_KEYWORDS,
@@ -100,6 +101,7 @@ export default async function RootLayout({
         <GlobalJsonLd />
         {!databaseOnline ? <SiteOfflineNotice /> : null}
         <AosProvider>{children}</AosProvider>
+        <BrowserErrorReporter />
         <AppToaster />
       </body>
     </html>
