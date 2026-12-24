@@ -185,7 +185,7 @@ export function Testimonials({ testimonials }: { testimonials: TestimonialItem[]
                             Share your experience with GCS
                         </h3>
                         <p className="mt-2 text-sm leading-relaxed text-gcs-muted-text">
-                            Your testimonial will appear on the homepage after submission.
+                            We review testimonials before they appear on the homepage.
                         </p>
 
                         {submitErr ? (
@@ -223,7 +223,7 @@ export function Testimonials({ testimonials }: { testimonials: TestimonialItem[]
                                         setSubmitErr(msg);
                                         return;
                                     }
-                                    setSubmitOk("Thanks — your testimonial has been sent for review.");
+                                    setSubmitOk("Thank you. Your testimonial has been sent for review.");
                                     setForm({ name: "", role: "", email: "", phone: "", quote: "" });
                                 } finally {
                                     setSubmitting(false);

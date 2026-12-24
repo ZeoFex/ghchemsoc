@@ -60,7 +60,7 @@ export default async function NewsPage() {
               </h1>
 
               <p className="gcs-lead mt-5 max-w-xl">
-                Announcements and articles from the Ghana Chemical Society desk.
+                Announcements and articles from the Ghana Chemical Society.
               </p>
             </div>
 
@@ -217,8 +217,8 @@ export default async function NewsPage() {
               </p>
 
               <p className="mt-2 text-sm leading-relaxed text-gcs-muted-text">
-                Faculty chapters, industry partners, and student reps can route
-                announcements through the secretariat.
+                Faculty chapters, industry partners and student reps can send
+                announcements to the secretariat.
               </p>
             </div>
 

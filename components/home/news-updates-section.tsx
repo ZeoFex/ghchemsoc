@@ -134,7 +134,7 @@ export function NewsUpdatesSection({ data }: { data: HomeNewsUpdatesData }) {
               From the society desk
             </h2>
             <p className="mt-4 max-w-lg text-base leading-relaxed text-gcs-muted-text md:text-lg">
-              Conferences, calls, outreach, and member resources—curated for the GCS community.
+              Conferences, calls, outreach and member resources from GCS.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">

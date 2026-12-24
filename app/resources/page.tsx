@@ -12,7 +12,7 @@ import { ArrowUpRight, FolderOpen, Library, Sparkles } from "lucide-react";
 export const metadata: Metadata = buildMetadata({
   title: "Resources",
   description:
-    "Videos, documents, and reference materials from the Ghana Chemical Society — conference recordings, guides, and useful links.",
+    "Videos, documents, and reference materials from the Ghana Chemical Society, including conference recordings, guides and useful links.",
   path: "/resources",
 });
 

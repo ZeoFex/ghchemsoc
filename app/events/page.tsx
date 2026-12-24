@@ -12,7 +12,7 @@ import { ArrowUpRight, Calendar, Clock, MapPin, Sparkles } from "lucide-react";
 export const metadata: Metadata = buildMetadata({
   title: "Conferences & events",
   description:
-    "GCS symposia, workshops, and member gatherings—dates, venues, and how to take part.",
+    "GCS symposia, workshops, and member gatherings, with dates, venues and how to take part.",
   path: "/events",
 });
 
@@ -52,7 +52,7 @@ export default async function EventsPage() {
                 Conferences &amp; events
               </div>
               <h1 className="gcs-page-title">
-                Where Ghana&rsquo;s chemistry community meets
+                Conferences, workshops and meetings
               </h1>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -265,14 +265,14 @@ export default async function EventsPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gcs-muted-text">Partners &amp; institutions</p>
               <p className="mt-3 text-base font-semibold text-gcs-foreground md:text-lg">Co-host or sponsor a GCS programme</p>
               <p className="mt-2 text-sm leading-relaxed text-gcs-muted-text">
-                We coordinate technical tracks, student outreach, and publication of proceedings alongside your team.
+                We work with your team on technical sessions, student outreach and publishing the proceedings.
               </p>
             </div>
             <Link
               href="/contact"
               className="group mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-gcs-primary px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-gcs-primary-hover md:mt-0 md:shrink-0"
             >
-              Start a conversation
+              Contact us
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </aside>

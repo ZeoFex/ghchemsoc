@@ -165,7 +165,7 @@ export function CmsDocumentSource({ url, urlPublicId, onChange, onClear, disable
             )}
           >
             <Upload className="h-5 w-5 text-gcs-primary" aria-hidden />
-            <p className="text-center text-sm text-slate-700">PDF, PowerPoint, Word, or ZIP — up to 50 MB</p>
+            <p className="text-center text-sm text-slate-700">PDF, PowerPoint, Word, or ZIP, up to 50 MB</p>
             <input
               type="file"
               accept=".pdf,.doc,.docx,.ppt,.pptx,.zip,application/pdf"

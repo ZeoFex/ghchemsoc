@@ -15,7 +15,7 @@ import { CmsLoginForm } from "@/components/cms/cms-login-form";
 
 export const metadata: Metadata = {
   title: "Admin sign in | Ghana Chemical Society",
-  description: "Sign in to manage the Ghana Chemical Society website — news, events, membership, and site content.",
+  description: "Sign in to manage the Ghana Chemical Society website: news, events, membership, and site content.",
 };
 
 const heroImage =
@@ -98,7 +98,7 @@ export default function CmsLoginPage() {
             <CapabilitiesList />
           </div>
 
-          <p className="text-xs text-white/45">Laboratory imagery — illustrative only.</p>
+          <p className="text-xs text-white/45">Laboratory photo for illustration only.</p>
         </div>
       </div>
 

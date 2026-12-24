@@ -277,7 +277,7 @@ export function MemberAnnouncementsCmsClient() {
             <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
               You are editing a bulletin that was already sent on{" "}
               {new Date(editingAnnouncement.sentAt).toLocaleString("en-GB")}. Saving updates the version members see
-              in their portal inbox — the original email that was delivered cannot be changed or recalled.
+              in their portal inbox. The original email that was delivered cannot be changed or recalled.
             </p>
           ) : null}
 
@@ -310,7 +310,7 @@ export function MemberAnnouncementsCmsClient() {
               </label>
               <label className="block md:col-span-2">
                 <CmsFieldLabel>
-                  Message body — shared across all {approvedCount} registered member(s)
+                  Message body, sent to all {approvedCount} registered member(s)
                 </CmsFieldLabel>
                 <CmsTextarea
                   required

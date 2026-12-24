@@ -100,7 +100,7 @@ async function main() {
       key: "join_page_header",
       eyebrow: "Membership",
       title: "How will I join?",
-      subtitle: "One clear path—laid out in four moves beside a snapshot of the community you're joining.",
+      subtitle: "Joining takes four steps, from choosing a category to getting your confirmation.",
       mediaId: joinHero.id,
     },
   });
@@ -111,7 +111,7 @@ async function main() {
       stepKey: "01",
       title: "Review categories",
       description:
-        "Compare student, professional, and corporate tiers—choose what matches your role and institution.",
+        "Compare student, professional, and corporate tiers and choose the one that matches your role and institution.",
     },
     {
       sortOrder: 1,
@@ -132,7 +132,7 @@ async function main() {
       stepKey: "04",
       title: "You're in",
       description:
-        "Get your confirmation, unlock the member space, and join events, publications, and committees.",
+        "Get your confirmation, then sign in to the member area and take part in events, publications and committees.",
     },
   ] as const;
 
@@ -163,7 +163,7 @@ async function main() {
         published: true,
         title: "Our mission",
         subtitle: "Chemistry in service of Ghana",
-        body: "We advance chemical education, research integrity, and evidence-based policy dialogue—linking universities, industry, and public institutions.",
+        body: "We advance chemical education, research integrity, and evidence-based policy, and we link universities, industry and public institutions.",
         layout: "default",
         mediaId: mMission.id,
       },
@@ -172,7 +172,7 @@ async function main() {
         published: true,
         title: "What we do",
         subtitle: null,
-        body: "Conferences, publications, outreach to schools, and professional networks that strengthen the chemical sciences nationwide.",
+        body: "We run conferences, publications, school outreach and professional networks for chemists across the country.",
         layout: "wide",
         mediaId: null,
       },
@@ -181,7 +181,7 @@ async function main() {
         published: true,
         title: "Governance & leadership",
         subtitle: "Executive oversight",
-        body: "The society is guided by elected officers who set policy, steward membership services, and represent Ghana’s chemical community nationally and internationally.",
+        body: "Elected officers set the society’s policy, run membership services and represent Ghana’s chemists at home and abroad.",
         layout: "default",
         mediaId: mGovernance.id,
       },
@@ -333,7 +333,7 @@ async function main() {
       eyebrow: "Contact",
       headline: "Reach the Ghana Chemical Society",
       subtext:
-        "Membership, partnerships, student chapters, and media enquiries — the secretariat coordinates responses across our networks.",
+        "Membership, partnerships, student chapters, and media enquiries all go to the secretariat.",
       cards: [
         { icon: "phone", title: "Phone", value: "+233 30 000 0000", description: "Secretariat · weekdays 09:00–17:00 GMT" },
         { icon: "mail", title: "Email", value: "secretariat@ghanachemicalsociety.org", description: "We aim to reply within a few business days" },
@@ -358,7 +358,7 @@ async function main() {
       sortOrder: 0,
       title: "National chemistry summit",
       excerpt:
-        "Plenary talks, poster sessions, and industry panels on sustainable synthesis, teaching labs, and strengthening university–industry links.",
+        "Plenary talks, poster sessions, and industry panels on sustainable synthesis, teaching labs, and links between universities and industry.",
       body:
         "The National Chemistry Summit brings together educators, postgraduate researchers, and industry partners for three days of plenaries, contributed talks, and poster sessions.\n\nExpect dedicated tracks on green synthesis, analytical method development suited to local supply chains, and practical ideas for revitalising teaching laboratories. Student chapters host a networking breakfast, and the society AGM is scheduled on the final afternoon.\n\nRegistration details and the full scientific programme will be confirmed by the secretariat. Members receive priority booking and discounted rates where applicable.",
       startDate: new Date("2026-06-18T09:00:00Z"),

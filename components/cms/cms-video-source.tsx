@@ -179,7 +179,7 @@ export function CmsVideoSource({ url, urlPublicId, onChange, onClear, disabled }
               <div className="text-center">
                 <p className="text-sm font-semibold text-slate-800">Drop your video here</p>
                 <p className="mt-1 text-xs text-slate-500">
-                  MP4, WebM, or MOV — up to {CMS_VIDEO_MAX_LABEL}. We optimize for smooth web playback.
+                  MP4, WebM, or MOV, up to {CMS_VIDEO_MAX_LABEL}. We optimize for smooth web playback.
                 </p>
               </div>
               <input

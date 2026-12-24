@@ -16,7 +16,7 @@ import { ArrowDown, ArrowUpRight, BookOpen, MapPin, Users } from "lucide-react";
 export const metadata: Metadata = buildMetadata({
   title: "About",
   description:
-    "Learn about the Ghana Chemical Society (ghchemsoc, GCS)—our mission, programmes, leadership, and values advancing chemistry in Ghana.",
+    "Learn about the Ghana Chemical Society (ghchemsoc, GCS): our mission, programmes, leadership and values.",
   path: "/about",
 });
 
@@ -187,8 +187,8 @@ export default async function AboutPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gcs-muted-text">Our story</p>
             <h2 className="gcs-section-title mt-3">Who we are and what we stand for</h2>
             <p className="gcs-lead mt-4 text-gcs-muted-text">
-              Learn about the society&apos;s mission, programmes, and the values that guide our work across Ghana&apos;s
-              chemical sciences community.
+              The society&apos;s mission, its programmes and the values that
+              guide its work.
             </p>
           </header>
 
@@ -204,7 +204,7 @@ export default async function AboutPage() {
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-200">Membership</p>
               <p className="mt-2 text-center text-lg font-semibold text-white sm:text-left sm:text-xl">
-                Ready to join Ghana&apos;s chemistry community?
+                Join the Ghana Chemical Society
               </p>
             </div>
             <Link

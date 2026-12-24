@@ -216,7 +216,7 @@ export function MembershipCmsDashboard() {
         setEmailNotice(data.email);
         if (data.email.sent) {
           notifyCmsSuccess(
-            data.email.mode === "logged" ? "Approved — email logged (dev)" : "Approved — welcome email sent",
+            data.email.mode === "logged" ? "Approved. Email logged (dev)" : "Approved. Welcome email sent",
             data.email.to
           );
         } else {
@@ -764,7 +764,7 @@ export function MembershipCmsDashboard() {
           dialogRow ? (
             <>
               <span className="font-semibold text-slate-900">{dialogRow.fullName}</span> will not receive a member ID.
-              Payment may already have been received — handle refunds outside the system if needed.
+              Payment may already have been received. Handle refunds outside the system if needed.
             </>
           ) : null
         }

@@ -152,8 +152,8 @@ export function EventRegistrationFormBuilder({ fields, onChange }: Props) {
                 }}
                 placeholder={
                   f.type === "paragraph"
-                    ? "Shown as descriptive text on the public form — press Enter for a new line"
-                    : "Shown below the label on the public form — press Enter for a new line"
+                    ? "Shown as descriptive text on the public form. Press Enter for a new line"
+                    : "Shown below the label on the public form. Press Enter for a new line"
                 }
               />
             </label>
@@ -176,7 +176,7 @@ export function EventRegistrationFormBuilder({ fields, onChange }: Props) {
                   placeholder={DEFAULT_FILE_ACCEPT}
                 />
                 <p className="mt-1 text-xs text-gcs-muted-text">
-                  Example: .pdf,.jpg,.png,.webp — includes images by default. Max 10 MB per file.
+                  Example: .pdf,.jpg,.png,.webp. Includes images by default. Max 10 MB per file.
                 </p>
               </label>
             ) : null}

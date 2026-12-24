@@ -308,7 +308,7 @@ export function LoginForm() {
                             {mode === "member" ? "Verifying…" : "Signing in…"}
                         </>
                     ) : mode === "member" ? (
-                        "Unlock member portfolio"
+                        "Open member portfolio"
                     ) : (
                         "Sign in"
                     )}

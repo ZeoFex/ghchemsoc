@@ -118,7 +118,7 @@ export function ContactForm() {
       </div>
       {err ? <p className="text-sm text-red-600">{err}</p> : null}
       {status === "success" ? (
-        <p className="text-sm font-medium text-emerald-700">Thank you — your message has been sent. The secretariat will respond when they can.</p>
+        <p className="text-sm font-medium text-emerald-700">Thank you. Your message has been sent. The secretariat will respond when they can.</p>
       ) : null}
       <Button
         type="submit"

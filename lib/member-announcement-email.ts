@@ -105,7 +105,7 @@ Ghana Chemical Society`;
         )}</p>`
       : ""
   }
-  <p style="margin-top:2rem;font-size:0.875rem;color:#94a3b8">Ghana Chemical Society — member bulletin</p>
+  <p style="margin-top:2rem;font-size:0.875rem;color:#94a3b8">Ghana Chemical Society member bulletin</p>
 </body>
 </html>`;
 

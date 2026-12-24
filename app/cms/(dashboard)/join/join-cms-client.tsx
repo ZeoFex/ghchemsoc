@@ -165,7 +165,7 @@ export function JoinCmsClient() {
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gcs-primary">Public site</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Join / membership</h1>
-        <p className="mt-2 text-sm text-slate-600">Homepage join block and membership registration hero. Upload images here — pasted image links are not used.</p>
+        <p className="mt-2 text-sm text-slate-600">Homepage join block and membership registration hero. Upload images here. Pasted image links are not used.</p>
       </div>
       {err ? <p className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{err}</p> : null}
 
@@ -291,7 +291,7 @@ export function JoinCmsClient() {
                         </li>
                         <li className="flex items-start gap-2">
                           <span aria-hidden className="mt-1 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-red-500" />
-                          <span>Remaining steps keep their order — re-number them after deletion if needed.</span>
+                          <span>Remaining steps keep their order. Renumber them after deletion if needed.</span>
                         </li>
                       </ul>
                     ),

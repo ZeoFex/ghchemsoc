@@ -7,11 +7,11 @@ export const HOMEPAGE_EXPLORE_DEFAULTS = {
   aboutBody:
     "The Ghana Chemical Society brings together educators, researchers, students, and industry professionals to strengthen chemistry education and research.",
   imageBadge: "Research & education",
-  imageHoverQuote: "A community dedicated to scientific excellence and national development",
+  imageHoverQuote: "Chemists working for science and national development",
   locationLabel: "Accra, Ghana",
   secondaryBadge: "Collaboration",
   bottomBlurb:
-    "From undergraduate training to industrial partnerships—we foster networks, disseminate knowledge, and raise the profile of chemistry in Ghana and beyond.",
+    "We connect chemists, share knowledge and raise the profile of chemistry in Ghana, from undergraduate training to industrial partnerships.",
   fallbackMainImageUrl: "/Hero/hero.jpg",
   fallbackMainImageAlt: "Chemistry laboratory research",
   fallbackSecondaryImageUrl:

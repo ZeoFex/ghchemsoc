@@ -12,7 +12,7 @@ export const SITE_FOOTER_DEFAULTS = {
   headlineLine2: "SOCIETY",
   helplineText: "Secretariat: secretariat@ghanachemicalsociety.org",
   description:
-    "The Ghana Chemical Society connects professionals across research, industry, and education—advancing chemistry and supporting members through networking, resources, and shared expertise.",
+    "The Ghana Chemical Society connects professionals across research, industry, and education. We support members through networking, resources and shared expertise.",
   copyrightText: "© 2026 Ghana Chemical Society. All rights reserved.",
   trademarkLabel: "Trademark & legal",
   trademarkHref: "/contact",

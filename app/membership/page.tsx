@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: "Membership registration and renewal",
   description:
-    "Register or renew your Ghana Chemical Society membership—certificate name, affiliation, and declaration.",
+    "Register or renew your Ghana Chemical Society membership online.",
   path: "/membership",
 });
 
@@ -121,14 +121,14 @@ export default function MembershipPage() {
                 Join a national community of chemists and chemical professionals.
               </h1>
               <p className="mt-2 text-sm leading-relaxed text-white/75">
-                Annual membership is {formatGhs(MEMBERSHIP_FEE_GHS)} — active for 12 months from verified payment.
+                Annual membership is {formatGhs(MEMBERSHIP_FEE_GHS)}. It runs for 12 months from verified payment.
               </p>
             </div>
             <BenefitsList />
           </div>
 
           <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-white/45">
-            <span>Illustrative imagery.</span>
+            <span>Photo for illustration.</span>
             <Link
               href="/contact"
               className="inline-flex items-center gap-1 font-semibold text-sky-200/80 transition hover:text-white"

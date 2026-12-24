@@ -160,7 +160,7 @@ export function PartnershipsCmsClient() {
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gcs-primary">Public homepage</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Partnership cards</h1>
         <p className="mt-2 max-w-2xl text-sm text-slate-600">
-          Image cards with category tags — shown on the homepage where facilities used to appear.
+          Image cards with category tags, shown on the homepage where facilities used to appear.
         </p>
       </div>
       {err ? <p className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{err}</p> : null}

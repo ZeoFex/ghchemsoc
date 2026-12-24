@@ -11,7 +11,7 @@ export const SITE_LOCALE = "en_GH";
 export const PRODUCTION_FALLBACK_URL = "https://www.ghchemsoc.org";
 
 export const DEFAULT_DESCRIPTION =
-  "The Ghana Chemical Society (ghchemsoc, GCS) connects professionals across research, industry, and education—advancing chemistry in Ghana through networking, resources, conferences, and shared expertise.";
+  "The Ghana Chemical Society (ghchemsoc, GCS) connects professionals across research, industry, and education in Ghana through conferences, resources and networking.";
 
 export const DEFAULT_KEYWORDS = [
   "Ghana Chemical Society",

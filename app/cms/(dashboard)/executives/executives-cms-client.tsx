@@ -133,7 +133,7 @@ export function ExecutivesCmsClient() {
 
       <CmsCard className="p-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <CmsSectionTitle description="Portrait photo — upload square or portrait; nothing is cropped on the public page.">
+          <CmsSectionTitle description="Portrait photo. Upload square or portrait; nothing is cropped on the public page.">
             {editingId ? "Edit executive" : "Add executive"}
           </CmsSectionTitle>
           {editingId ? (

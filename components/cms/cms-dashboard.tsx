@@ -265,7 +265,7 @@ export function CmsDashboard({ counts, stats, degraded }: CmsDashboardProps) {
 
       {degraded ? (
         <p className="rounded-xl border border-amber-200/80 bg-amber-50/80 px-4 py-3 text-sm text-amber-900">
-          Some figures are temporarily unavailable. You can continue working — try refreshing shortly.
+          Some figures are temporarily unavailable. You can keep working. Try refreshing shortly.
         </p>
       ) : null}
 

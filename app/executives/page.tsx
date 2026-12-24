@@ -47,8 +47,8 @@ export default async function ExecutivesPage() {
               </div>
               <h1 className="text-3xl font-semibold tracking-tight text-gcs-foreground md:text-4xl">Executive officers</h1>
               <p className="gcs-lead mx-auto mt-5 max-w-2xl">
-                The elected and appointed leaders who steward programmes, governance, and representation for members
-                across Ghana.
+                The elected and appointed officers who run the society and
+                represent its members across Ghana.
               </p>
             </header>
           </div>

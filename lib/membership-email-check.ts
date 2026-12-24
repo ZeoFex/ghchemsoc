@@ -29,7 +29,7 @@ export function membershipEmailBlockMessage(
         ? `This email is already registered. Sign in with your member ID (${memberId}) or contact the secretariat.`
         : "This email is already registered as an approved member. Contact the secretariat.";
     case "payment_submitted":
-      return "An application with this email is awaiting secretariat approval. You will receive a member ID by email when approved — no need to apply again.";
+      return "An application with this email is awaiting secretariat approval. You will receive a member ID by email when approved, so there is no need to apply again.";
     case "pending_payment":
       return "An application with this email is already in progress. Complete payment on that application or contact the secretariat if you need help.";
     case "rejected":

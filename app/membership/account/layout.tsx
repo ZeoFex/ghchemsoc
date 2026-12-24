@@ -12,7 +12,7 @@ import { MemberPortalProvider } from "@/components/membership/member-portal-cont
 export const metadata: Metadata = buildMetadata({
   title: "Member portfolio",
   description:
-    "Your Ghana Chemical Society member portfolio—benefits, resources, profile, and payment history.",
+    "Your Ghana Chemical Society member portfolio: benefits, resources, profile and payment history.",
   path: "/membership/account",
   noIndex: true,
 });

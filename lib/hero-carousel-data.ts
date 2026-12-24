@@ -17,7 +17,7 @@ export const FALLBACK_HERO_SLIDES: HeroCarouselSlide[] = [
     eyebrow: "Ghana Chemical Society",
     title: "Welcome to the Ghana Chemical Society",
     description:
-      "Your hub for chemistry education, professional growth, and national scientific dialogue.",
+      "Chemistry education, professional development and scientific discussion in Ghana.",
     variant: "logo",
     imageSrc: "/logo/ghana-chemical-society-logo.png",
     imageAlt: "Ghana Chemical Society official logo",
@@ -29,7 +29,7 @@ export const FALLBACK_HERO_SLIDES: HeroCarouselSlide[] = [
     eyebrow: "Ghana Chemical Society",
     title: "Upcoming Annual Chemistry Conference",
     description:
-      "Connect with researchers, educators, and industry partners shaping the future of chemistry in Ghana.",
+      "Meet researchers, educators and industry partners working in chemistry in Ghana.",
     variant: "photo",
     imageSrc:
       "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=2000&q=80",
@@ -42,7 +42,7 @@ export const FALLBACK_HERO_SLIDES: HeroCarouselSlide[] = [
     eyebrow: "Ghana Chemical Society",
     title: "Advancing chemical sciences in Ghana",
     description:
-      "Supporting discovery, safety, and innovation from the classroom to the laboratory and beyond.",
+      "Supporting research, safety and teaching in classrooms and laboratories.",
     variant: "photo",
     imageSrc:
       "https://images.unsplash.com/photo-1628595351029-c2bf17511435?auto=format&fit=crop&w=2000&q=80",
@@ -55,7 +55,7 @@ export const FALLBACK_HERO_SLIDES: HeroCarouselSlide[] = [
     eyebrow: "Ghana Chemical Society",
     title: "Join our community of researchers",
     description:
-      "Collaborate across universities, industry, and public institutions to strengthen chemistry for society.",
+      "Work with colleagues in universities, industry and public institutions.",
     variant: "photo",
     imageSrc:
       "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=2000&q=80",

@@ -125,7 +125,7 @@ export default function NotFound() {
           Page not found
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-gcs-muted-text sm:text-base">
-          That route didn’t react. Let’s rebalance the mixture and get you back to safety.
+          We could not find that page. It may have moved, or the link may be wrong.
         </p>
 
         <div className="mt-8 flex justify-center">

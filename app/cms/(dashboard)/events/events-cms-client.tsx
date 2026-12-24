@@ -128,7 +128,7 @@ export function EventsCmsClient() {
     e.preventDefault();
     setErr(null);
     if (!form.imageUrl) {
-      setErr("Upload an event image — pasted URLs are not supported here.");
+      setErr("Upload an event image. Pasted URLs are not supported here.");
       return;
     }
     const cleanedFields = cleanRegistrationFormFields(form.registrationFormFields);
@@ -439,7 +439,7 @@ export function EventsCmsClient() {
               onChange={(html) => setForm((f) => ({ ...f, body: html }))}
               imageFolder="events/body"
               minHeight="320px"
-              placeholder="Full description for the public event page — headings, lists, tables, and inline images."
+              placeholder="Full description for the public event page: headings, lists, tables, and inline images."
             />
           </div>
           <label>

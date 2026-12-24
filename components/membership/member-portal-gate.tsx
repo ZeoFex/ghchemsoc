@@ -48,8 +48,8 @@ export function MemberPortalGate({ children }: { children: React.ReactNode }) {
     const memberId = normalizeMemberId(profile.memberId);
     return (
       <GateCard
-        title="Sign in to unlock your portfolio"
-        subtitle="We found your membership on this device. Authenticate to view benefits, resources, and payments."
+        title="Sign in to open your portfolio"
+        subtitle="We found your membership on this device. Sign in to see your benefits, resources and payments."
       >
         <div className="mx-auto mt-5 max-w-sm rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-left">
           <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-gcs-muted-text">Your member ID</p>

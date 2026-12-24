@@ -27,8 +27,8 @@ export function memberProfileFromApplication(row: MembershipApplication): Member
         id: `${memberId}-membership`,
         date: verifiedAt.toISOString(),
         description: row.paymentMethod
-          ? `Annual membership dues — ${membershipPaymentMethodLabel(row.paymentMethod)}`
-          : "Annual membership dues — verified",
+          ? `Annual membership dues: ${membershipPaymentMethodLabel(row.paymentMethod)}`
+          : "Annual membership dues (verified)",
         amountGhs: row.amountGhs,
         status: "completed",
         ...(row.paystackReference ? { reference: row.paystackReference } : {}),
@@ -53,7 +53,7 @@ export function memberLoginErrorMessage(
   }
 
   if (row.status === "payment_submitted") {
-    return "Your payment was received but your membership is not approved yet. The secretariat must approve your application before you can sign in — you will receive another email with your member ID when that happens.";
+    return "Your payment was received but your membership is not approved yet. The secretariat must approve your application before you can sign in. You will receive another email with your member ID when that happens.";
   }
   if (row.status === "pending_payment") {
     return "Complete membership payment first, then wait for secretariat approval before signing in.";

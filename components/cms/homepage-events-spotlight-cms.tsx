@@ -225,7 +225,7 @@ export function HomepageEventsSpotlightCms() {
             label="Spotlight image"
             folder="homepage-events"
             required
-            helperText="Shown beside your headline on the homepage — use a bright conference or lab photo."
+            helperText="Shown beside your headline on the homepage. Use a bright conference or lab photo."
             previewUrl={form.imageUrl || null}
             onChange={(url, publicId) => setForm((f) => (f ? { ...f, imageUrl: url, imagePublicId: publicId } : f))}
             onClear={() => setForm((f) => (f ? { ...f, imageUrl: "", imagePublicId: null } : f))}

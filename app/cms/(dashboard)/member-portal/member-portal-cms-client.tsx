@@ -368,7 +368,7 @@ export function MemberPortalCmsClient() {
 
         <form className="mt-8 space-y-5 border-t border-slate-200 pt-8" onSubmit={saveBenefit}>
           <p className="text-sm font-semibold text-slate-800">
-            {editingBenefitId ? "Edit card" : "Add card"} — {SECTIONS.find((s) => s.id === benefitForm.section)?.label}
+            {editingBenefitId ? "Edit card" : "Add card"}: {SECTIONS.find((s) => s.id === benefitForm.section)?.label}
           </p>
           <div className="grid gap-4 md:grid-cols-2">
             <label>
