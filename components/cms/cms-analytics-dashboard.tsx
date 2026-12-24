@@ -173,7 +173,7 @@ export function CmsAnalyticsDashboard() {
       <div className="grid gap-6 lg:grid-cols-2">
         <YearBarChart
           title="New registered members by year"
-          description="Members approved and issued a member ID — registration year is based on approval date."
+          description="Members approved and issued a member ID. Registration year is based on approval date."
           rows={data.membersRegisteredByYear}
           barClassName="bg-gradient-to-r from-emerald-500 to-teal-600"
         />

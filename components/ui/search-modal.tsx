@@ -274,7 +274,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                                             <Search className="h-8 w-8 text-gcs-muted-text/50" />
                                         </div>
                                         <p className="text-gcs-muted-text font-medium">No results found for &quot;{query}&quot;</p>
-                                        <p className="text-gcs-muted-text/80 text-sm mt-1">Try another keyword or browse quick actions below</p>
+                                        <p className="text-gcs-muted-text/80 text-sm mt-1">Try another keyword or use the links below</p>
                                     </div>
                                 )
                             ) : (

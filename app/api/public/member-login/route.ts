@@ -48,7 +48,7 @@ export async function POST(request: Request) {
       {
         ok: false,
         message:
-          "Could not verify membership right now. If this persists, the database may be unavailable — try again shortly.",
+          "Could not verify membership right now. Please try again shortly.",
       },
       { status: 503 }
     );

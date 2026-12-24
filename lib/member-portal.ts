@@ -67,13 +67,13 @@ export const MEMBER_PORTAL_DEFAULTS = {
   dashboardEyebrow: "Member area",
   dashboardTitle: "Your GCS portfolio",
   dashboardLead:
-    "Welcome to your Ghana Chemical Society member space. Review your credential, explore benefits, and access resources curated for verified members.",
+    "Welcome to your Ghana Chemical Society member space. Here you can check your membership details, see your benefits and open members-only resources.",
   benefitsTitle: "Membership benefits",
   benefitsLead:
-    "As an approved member you can access society programmes, networking, and professional development opportunities listed below.",
+    "As an approved member you can use the programmes, networking and professional development listed below.",
   resourcesTitle: "Members-only resources",
   resourcesLead:
-    "Quick links to publications, events, safety materials, and guidance maintained for the GCS community.",
+    "Links to publications, events, safety materials and guidance for GCS members.",
 } as const;
 
 export const MEMBER_BENEFIT_DEFAULTS: Omit<MemberBenefitPublic, "id">[] = [
@@ -116,7 +116,7 @@ export const MEMBER_BENEFIT_DEFAULTS: Omit<MemberBenefitPublic, "id">[] = [
   {
     section: "resources",
     title: "Member publications shelf",
-    description: "Curated notices, society journals, and technical digests reserved for members.",
+    description: "Notices, society journals and technical digests for members only.",
     body: null,
     href: "/publications",
     iconKey: "book",
@@ -217,7 +217,7 @@ export function memberPortalCmsFallback(storageMessage?: string) {
       dbReady: false as const,
       message:
         storageMessage ??
-        "Member portal tables are not set up yet. Run: npx prisma db push — then restart the dev server.",
+        "Member portal tables are not set up yet. Run: npx prisma db push, then restart the dev server.",
     },
   };
 }

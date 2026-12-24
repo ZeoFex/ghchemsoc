@@ -54,15 +54,15 @@ export default function LoginPage() {
                     <div className="max-w-md space-y-4">
                         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-200/90">Portal access</p>
                         <h1 className="text-2xl font-semibold leading-tight tracking-tight text-white sm:text-3xl lg:text-[2.125rem] lg:leading-[1.15] xl:text-4xl">
-                            Science, collaboration, and chemistry across Ghana.
+                            Member and staff sign-in
                         </h1>
                         <p className="text-sm leading-relaxed text-white/75 lg:text-base">
-                            Members unlock their portfolio with email and member ID. Staff and administrators use secure
-                            email and password.
+                            Members sign in with their email and member ID.
+                            Staff and administrators use an email and password.
                         </p>
                     </div>
 
-                    <p className="text-xs text-white/45">Laboratory research imagery — illustrative only.</p>
+                    <p className="text-xs text-white/45">Laboratory photo for illustration only.</p>
                 </div>
             </div>
 

@@ -13,7 +13,7 @@ const ITEMS = [
   },
   {
     title: "Research & standards",
-    body: "Promoting rigorous practice, integrity, and collaboration through programmes and events.",
+    body: "We promote good practice, integrity and collaboration through our programmes and events.",
     icon: FlaskConical,
     href: "/events",
     cta: "Upcoming events",
@@ -34,10 +34,10 @@ export function ScienceStrip() {
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gcs-muted-text">GCS in focus</p>
           <h2 className="mt-4 text-2xl font-semibold tracking-tight text-gcs-foreground sm:text-3xl">
-            A modern society for chemistry in Ghana
+            The society for chemistry in Ghana
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-gcs-muted-text sm:text-base">
-            Clear value for members, partners, and the public—without the heavy animations.
+            What we do for members, partners and the public.
           </p>
         </div>
 

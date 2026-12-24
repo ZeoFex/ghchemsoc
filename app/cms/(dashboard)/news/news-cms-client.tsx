@@ -332,7 +332,7 @@ export function NewsCmsClient() {
       <CmsPageHero
         eyebrow="Public site"
         title="News"
-        description="Build each article in three steps. Only the headline is needed to save a draft — cover image, author, date, and body are all optional. The public URL is created automatically from the title."
+        description="Build each article in three steps. Only the headline is needed to save a draft. Cover image, author, date, and body are all optional. The public URL is created automatically from the title."
         icon={Newspaper}
         action={
           editingId ? (

@@ -70,7 +70,7 @@ const memberResources: {
 }[] = [
     {
         title: "Member publications shelf",
-        description: "Curated notices, society journals, and technical digests reserved for members.",
+        description: "Notices, society journals and technical digests for members only.",
         href: "/publications",
         icon: BookOpen,
         hint: "Updated quarterly",
@@ -165,7 +165,7 @@ export function MemberAccountDashboard() {
                     <Link href="/login?role=member" className="font-medium text-gcs-primary hover:underline">
                         member sign-in
                     </Link>{" "}
-                    with your email and GCS member ID to unlock your portfolio.
+                    with your email and GCS member ID to open your portfolio.
                 </p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
                     <Button asChild className="h-11 rounded-full bg-gcs-primary px-8 text-sm text-white hover:bg-gcs-primary-hover">
@@ -192,8 +192,9 @@ export function MemberAccountDashboard() {
                 </div>
                 <h1 className="mt-6 text-xl font-semibold tracking-tight text-gcs-foreground">Sign in to view your portfolio</h1>
                 <p className="mt-3 text-sm leading-relaxed text-gcs-muted-text">
-                    We found your membership application on this browser. Enter the same email and your GCS member ID on
-                    the member sign in page we verify them before showing resources and payment history.
+                    We found your membership application on this browser. Enter the same email and your GCS member
+                    ID on the member sign-in page. We verify them before showing
+                    resources and payment history.
                 </p>
                 <p className="mt-4 font-mono text-sm font-medium text-gcs-foreground">{displayMemberId}</p>
                 <div className="mt-8 flex justify-center">
@@ -391,12 +392,13 @@ export function MemberAccountDashboard() {
                             </span>
                             <div>
                                 <h2 className="text-base font-semibold tracking-tight text-gcs-foreground">Members-only resources</h2>
-                                <p className="text-xs text-gcs-muted-text">Curated for verified members</p>
+                                <p className="text-xs text-gcs-muted-text">For verified members</p>
                             </div>
                         </div>
                         <p className="mt-4 text-sm leading-relaxed text-gcs-muted-text">
-                            Entitlements finalize after the secretariat confirms your category and dues. Use these entry points
-                            in the meantime.
+                            Your full member access starts once the secretariat
+                            confirms your category and dues. You can use these
+                            links in the meantime.
                         </p>
                         <ul className="mt-6 grid gap-4 sm:grid-cols-2">
                             {memberResources.map((item) => {

@@ -6,7 +6,7 @@ export const HOMEPAGE_PARTNERSHIPS_DEFAULTS = {
   ctaLabel: "View all",
   ctaHref: "/contact",
   footerNote:
-    "Industry, academia, and government collaborators helping advance chemistry education, research, and outreach across Ghana.",
+    "We work with industry, universities and government on chemistry education, research and outreach across Ghana.",
 } as const;
 
 export const PARTNERSHIP_CARD_SEEDS = [

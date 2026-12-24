@@ -81,7 +81,7 @@ export function CmsImageUpload({
       if (!res.ok || !body) {
         let message = "Upload failed.";
         if (body) message = body.hint ?? body.detail ?? body.error ?? message;
-        else if (res.status === 401) message = "Sign in again — your session may have expired.";
+        else if (res.status === 401) message = "Sign in again. Your session may have expired.";
         setErr(message);
         return;
       }

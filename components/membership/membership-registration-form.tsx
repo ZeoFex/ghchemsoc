@@ -203,7 +203,7 @@ export function MembershipRegistrationForm() {
                 name="fullName"
                 label="Full name (certificate)"
                 required
-                hint="Include title if applicable — Dr., Prof., etc."
+                hint="Include your title if you have one (Dr., Prof., etc.)"
                 icon={BadgeCheck}
                 autoComplete="name"
                 placeholder="Dr. Felix Owusu"
@@ -270,7 +270,7 @@ export function MembershipRegistrationForm() {
               name="declarationLegalName"
               label="Legal name (signature)"
               required
-              hint="Surname last — electronic signature."
+              hint="Surname last. This is your electronic signature."
               icon={PenLine}
               autoComplete="name"
               placeholder="Owusu Felix"

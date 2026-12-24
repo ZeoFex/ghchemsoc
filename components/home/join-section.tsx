@@ -11,7 +11,7 @@ const defaultSteps = [
     k: "01",
     title: "Review categories",
     description:
-      "Compare student, professional, and corporate tiers—choose what matches your role and institution.",
+      "Compare student, professional, and corporate tiers and choose the one that matches your role and institution.",
   },
   {
     k: "02",
@@ -29,7 +29,7 @@ const defaultSteps = [
     k: "04",
     title: "You're in",
     description:
-      "Get your confirmation, unlock the member space, and join events, publications, and committees.",
+      "Get your confirmation, then sign in to the member area and take part in events, publications and committees.",
   },
 ] as const;
 
@@ -59,7 +59,7 @@ export function JoinSection({ cms }: Props) {
   const title = cms?.title ?? "How will I join?";
   const subtitle =
     cms?.subtitle ??
-    "One clear path—laid out in four moves beside a snapshot of the community you're joining.";
+    "Joining takes four steps, from choosing a category to getting your confirmation.";
   const heroSrc = cms?.heroSrc ?? "/Hero/hero.jpg";
   const heroAlt = cms?.heroAlt ?? "Chemists and laboratory research";
 
@@ -98,7 +98,7 @@ export function JoinSection({ cms }: Props) {
             <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/85">Ghana Chemical Society</p>
               <p className="mt-2 max-w-md text-lg font-medium leading-snug text-white md:text-xl">
-                Join peers in education, research, and industry—nationwide.
+                Join chemists in education, research and industry across Ghana.
               </p>
             </div>
           </motion.div>
@@ -140,9 +140,9 @@ export function JoinSection({ cms }: Props) {
           className="flex flex-col items-stretch justify-between gap-6 rounded-[1.75rem] border border-gcs-border/50 bg-white px-6 py-8 shadow-sm ring-1 ring-gcs-border/20 sm:flex-row sm:items-center sm:px-8 md:rounded-[2rem] md:py-10"
         >
           <div className="text-center sm:text-left">
-            <p className="text-sm font-medium text-gcs-foreground md:text-base">Ready when you are.</p>
+            <p className="text-sm font-medium text-gcs-foreground md:text-base">Ready to apply?</p>
             <p className="mt-1 text-sm text-gcs-muted-text">
-              Institutional or group enquiries—{" "}
+              For institutional or group enquiries,{" "}
               <Link
                 href="/contact"
                 className="font-semibold text-gcs-primary underline-offset-[3px] hover:text-gcs-primary-hover hover:underline"

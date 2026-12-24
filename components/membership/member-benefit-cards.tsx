@@ -12,7 +12,7 @@ export function MemberBenefitCards({ items }: { items: MemberBenefitPublic[] }) 
     return (
       <MemberPortalEmptyState
         message="No items published in this section yet."
-        hint="Check back soon — the secretariat may add programmes and resources here."
+        hint="Check back soon. The secretariat may add programmes and resources here."
       />
     );
   }

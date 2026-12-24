@@ -87,7 +87,7 @@ export async function sendMembershipApprovalEmail(params: {
   | { sent: false; error: string; preview?: MembershipApprovalEmailContent }
 > {
   if (!isValidEmail(params.email)) {
-    return { sent: false, error: "Application email address is not valid — member was approved but no email was sent." };
+    return { sent: false, error: "Application email address is not valid. The member was approved but no email was sent." };
   }
 
   const preview = buildMembershipApprovalEmail(params);

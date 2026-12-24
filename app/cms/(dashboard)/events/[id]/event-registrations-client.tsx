@@ -143,7 +143,7 @@ export function EventRegistrationsClient({ eventId }: { eventId: string }) {
         <CmsSectionTitle>Registration form builder</CmsSectionTitle>
         <p className="mt-2 text-sm text-gcs-muted-text">
           Add fields, reorder them, and choose types (short answer, email, dropdown, file upload, section headings, and more).
-          Use stable field IDs — they are stored with each answer. File fields are ideal for abstracts and supporting documents.
+          Use stable field IDs, because they are stored with each answer. Use file fields for abstracts and supporting documents.
         </p>
         <div className="mt-6">
           <EventRegistrationFormBuilder fields={fields} onChange={setFields} />

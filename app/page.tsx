@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Ghana Chemical Society (ghchemsoc) | Official GCS Website",
   absoluteTitle: true,
   description:
-    "Official website of the Ghana Chemical Society (ghchemsoc, GCS). Discover events, publications, membership, and chemistry resources in Ghana.",
+    "Official website of the Ghana Chemical Society (ghchemsoc, GCS). Events, publications, membership and chemistry resources in Ghana.",
   path: "/",
 });
 import { HeroWithCms } from "@/components/home/hero-with-cms";

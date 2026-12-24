@@ -17,7 +17,7 @@ export async function JoinWithCms() {
     title: header?.title ?? "How will I join?",
     subtitle:
       header?.subtitle ??
-      "One clear path—laid out in four moves beside a snapshot of the community you're joining.",
+      "Joining takes four steps, from choosing a category to getting your confirmation.",
     heroSrc: header?.media?.url ?? "/Hero/hero.jpg",
     heroAlt: header?.media?.alt ?? "Chemists and laboratory research",
     steps: steps.map((s) => ({

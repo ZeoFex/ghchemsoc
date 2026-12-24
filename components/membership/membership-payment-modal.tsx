@@ -673,8 +673,8 @@ export function MembershipPaymentModal({
 
               {method === "bank_transfer" ? (
                 <p className="text-sm leading-relaxed text-gcs-muted-text">
-                  We&apos;ll generate a one-time account number. Transfer the exact amount — verification
-                  is automatic.
+                  We&apos;ll generate a one-time account number. Transfer the
+                  exact amount and we confirm it automatically.
                 </p>
               ) : null}
 
@@ -709,7 +709,7 @@ export function MembershipPaymentModal({
               <p className="flex items-start gap-2 text-xs leading-relaxed text-gcs-muted-text">
                 <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gcs-primary/60" aria-hidden />
                 {paystackMode === "test"
-                  ? "Test mode — no real charges."
+                  ? "Test mode. No real charges."
                   : paystackMode === "live"
                     ? "Encrypted via Paystack. GCS never stores card or PIN details."
                     : "You'll complete payment on Paystack's secure page."}

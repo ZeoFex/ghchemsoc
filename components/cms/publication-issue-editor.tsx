@@ -155,7 +155,7 @@ export function PublicationIssueEditor({
       <div className="md:col-span-2 rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
         <p className="text-sm font-semibold text-slate-900">Readers &amp; authors (contact emails)</p>
         <p className="mt-1 text-sm text-slate-600">
-          Stored for editorial correspondence only — not shown as links on the public publications page.
+          Stored for editorial correspondence only. Not shown as links on the public publications page.
         </p>
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           <label className="block">

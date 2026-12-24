@@ -3,7 +3,7 @@ export const RESOURCES_PAGE_ID = "resources_page" as const;
 export const RESOURCES_PAGE_DEFAULTS = {
   eyebrow: "Resources",
   headline: "Videos, documents & tools",
-  lead: "Conference recordings, slide decks, technical guides, and useful links curated by the Ghana Chemical Society for members and the wider chemistry community.",
+  lead: "Conference recordings, slide decks, technical guides and useful links from the Ghana Chemical Society, for members and anyone interested in chemistry.",
 } as const;
 
 export type ResourcesPagePublic = {
