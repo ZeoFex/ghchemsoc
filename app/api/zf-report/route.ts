@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { currentAdmin } from "@/lib/monitoring/current-admin";
+import { CLIENT_NAME, currentAdmin } from "@/lib/monitoring/current-admin";
 import { allowReport, reportIncident } from "@/lib/monitoring/zeofex-monitor";
 
 const TOPICS: Record<string, { label: string; payment: boolean }> = {
@@ -26,14 +26,18 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Bad request" }, { status: 400 });
   }
 
-  // Which admin, if one is signed in (never trusted from the browser).
+  // Which client and which of their admins, if one is signed in (never trusted from the browser).
   let customerRef: string | undefined;
   let customerName: string | undefined;
+  let reporterName: string | undefined;
+  let reporterRole: string | undefined;
   try {
     const who = await currentAdmin();
     if (who) {
       customerRef = who.id;
-      customerName = who.name;
+      customerName = CLIENT_NAME;
+      reporterName = who.name;
+      reporterRole = who.role;
     }
   } catch {
     /* not signed in */
@@ -56,6 +60,8 @@ export async function POST(req: NextRequest) {
       category: topic.payment ? "PAYMENT" : "GENERAL",
       customerRef,
       customerName,
+      reporterName,
+      reporterRole,
       userNote: note,
       data: { topic: String(b.topic ?? "other"), userAgent: req.headers.get("user-agent")?.slice(0, 200) },
       screenshot,
@@ -73,6 +79,8 @@ export async function POST(req: NextRequest) {
     url: str(b.url, 500),
     customerRef,
     customerName,
+    reporterName,
+    reporterRole,
     data: { userAgent: req.headers.get("user-agent")?.slice(0, 200) },
   });
   return NextResponse.json({ ok: true });

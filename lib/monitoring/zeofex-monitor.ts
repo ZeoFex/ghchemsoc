@@ -16,7 +16,11 @@ export type IncidentReport = {
   category?: "PAYMENT" | "GENERAL";
   severity?: "CRITICAL" | "HIGH" | "NORMAL" | "LOW";
   customerRef?: string;
+  /** The client the report comes from. */
   customerName?: string;
+  /** The person who reported it, and their role on the site. */
+  reporterName?: string;
+  reporterRole?: string;
   userNote?: string;
   data?: Record<string, unknown>;
   fingerprint?: string;
